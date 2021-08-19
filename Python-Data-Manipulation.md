@@ -1,5 +1,5 @@
 ### Pandas Data Series: Create and display a one-dimensional array-like object containing an array of data
-`import pandas as pd`
+> `import pandas as pd`
 ` ds = pd.Series([1,2,3,4])`
 ` print(ds)`
 
